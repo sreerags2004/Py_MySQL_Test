@@ -190,5 +190,6 @@ while True:
         break
     else:
         print('enter valid choice')
-
+else:
+    e1.connector.close()
 
